@@ -1,0 +1,27 @@
+name: 📁 Format Request
+description: Request support for a new file format
+labels: ["enhancement", "format-request"]
+body:
+  - type: input
+    id: format
+    attributes:
+      label: Format
+      description: "Which format would you like supported?"
+      placeholder: "AVIF"
+    validations:
+      required: true
+  - type: dropdown
+    id: direction
+    attributes:
+      label: Convert from or to this format?
+      options:
+        - Convert FROM this format
+        - Convert TO this format
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: Why do you need this format?
